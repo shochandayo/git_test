@@ -1,0 +1,16 @@
+{
+  "name": "git_test",
+  "version": "1.0.0",
+  "description": "Git learning demo — with test coverage",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0",
+    "jest-environment-jsdom": "^29.0.0",
+    "jest-axe": "^8.0.0"
+  },
+  "jest": {
+    "testEnvironment": "jsdom"
+  }
+}
